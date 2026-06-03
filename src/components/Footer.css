@@ -1,0 +1,3 @@
+.main-footer__bg{ background-image: url("assets/images/backgrounds/footer-bg-1-1.jpg"); background-size: cover; background-position: center; }
+.footer-widget__post img{ width:64px; height:64px; object-fit:cover; }
+.footer-widget__links a{ color: inherit; }

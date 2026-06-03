@@ -1,0 +1,27 @@
+version: '3.8'
+services:
+  redis:
+    image: 'redis:7-alpine'
+    container_name: sanop-redis
+    ports:
+      - '6379:6379'
+    volumes:
+      - redis-data:/data
+
+  backend:
+    build: .
+    container_name: sanop-backend
+    command: node server/server.js
+    env_file: .env
+    environment:
+      - REDIS_URL=redis://redis:6379
+    depends_on:
+      - redis
+    ports:
+      - '4000:4000'
+    volumes:
+      - ./:/app
+
+volumes:
+  redis-data:
+    driver: local

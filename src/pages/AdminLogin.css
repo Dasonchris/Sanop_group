@@ -1,0 +1,8 @@
+.admin-login-main { padding: 60px 20px; }
+.admin-login-container { max-width: 560px; margin-top: 20px; }
+.admin-login-card { background: #fff; border-radius: 20px; padding: 32px; box-shadow: 0 20px 60px rgba(0,0,0,0.08); }
+.admin-login-label { display: block; margin-bottom: 12px; }
+.admin-login-input { width: 100%; margin-top: 8px; padding: 12px 14px; border-radius: 10px; border: 1px solid #ddd; }
+.admin-error-text { color: #d32f2f; margin-bottom: 16px; }
+.admin-login-full-width { width: 100%; }
+.admin-login-note { margin-top: 18px; font-size: 14px; color: #666; }
